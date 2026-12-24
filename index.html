@@ -1,312 +1,479 @@
-﻿<!DOCTYPE html>
 
-<html>
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
 
 <head>
 
-    <title>My First Website</title>
-    <style>:root { --main-color: cyan;
---bg-color: #020024;} 
-html {
-    scroll-behavior: smooth;
-}  
-section {
-    scroll-margin-top: 50px;
-}
-        body {
-              background: linear-gradient(
-        135deg,
-        #090979,
-        #020024,
-        #000000
-    );
+    <!-- Page Information -->
+    <meta charset="UTF-8">
 
-overflow-x: hidden;}
- 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        h1 { color: white;
-             font-size: 60px;
-             text-align: center;
-             letter-spacing: 5px;
-           
-        } 
+    <meta name="description" content="Explore amazing places, discover new destinations and experience unforgettable adventures.">
 
-        p {
-           color: white;
-           font-size: 40px;
-           margin-top: 100px;
-           margin-left: 50px;
-           border: 2px solid white;
-           padding: 30px;
-           border-radius: 50px;
-           background-color: #333333;
-           width: 90%;
-           max-width: 600px;
-           height: 150px;
-           font-family: Georgia;
-           font-weight: bold;
-           text-decoration: none;
-           line-height: 2;
-           opacity: 1;
-           cursor: pointer;
-           box-shadow: 0px 0px 15px gray;
-           transition: 0.5s;
-           background: rgba(255, 255, 255, 0.1);
-backdrop-filter: blur(10px);
+    <!-- Website Title -->
+    <title>Beyond The Map | Explore The World</title>
+
+    <!-- Website Design -->
+    <style>
+        /* General Settings */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+    
+        /* Navigation Bar */
+        .navbar {
+        width: 100%;
+        height: 75px;
+        background-color: #071421;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 24px;
+        border-bottom: 1px solid #183447;
+        gap: 16px;
+
     }
+    /* Website Logo */
+    .logo {
+        color: #00e6c3;
+        font-size: 25px;
+        font-weight: bold;
+        white-space: nowrap;
 
-
-h1 {
-    color: white !important;
-    text-align: center;
-}
-h2 {
-    color: white;
-    text-align: center;
-}
-button {
-    background-color: blue;
-    color: white;
-    border-radius: 12px;
-
-padding: 12px 25px;
-font-size: 18px;
-cursor: pointer;
-box-shadow: 0 0 15px blue;}
-button:hover {
-    background-color: purple;
-    transform: scale(1.1);
-    transition: 0.3s;
-}
-button:active {
-    transform: scale(0.95);
-    background-color: darkblue;
-}
-.container {
-    display: flex;
-
-justify-content: center;
-gap: 25px;
-align-items: center;
-flex-wrap: wrap;}
-.container div {
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    color: white;
-    padding: 30px;
-    margin: 10px;
-    border-radius: 15px;
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    width: 100px;
-    height: 100px;
-    text-align: center;
-    transition: 0.3s;
-}
+    }
+    /* Navigation Links */
+    .nav-links {
+        display:flex;
+        flex-wrap: wrap;
+        list-style: none;
+        gap: 24px;
+    }
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-size: 15px;
+        white-space: nowrap;
+        transition: 0.3s;
+    }
+    .nav-links a:hover {
+        color: #00e6c3;
+    }
+    /* Hero Section */
 
 .hero {
-    text-align: center;
-    margin-top: 100px;
-}
+    width: 100%;
+    min-height: 600px;
 
-.hero-text {
-    color: rgba(255, 255, 255, 0.7);
-    font-size: 22px;
-    margin: 15px
- auto;   line-height: 1.6;
+    background:
+    linear-gradient(
+        rgba(3, 15, 25, 0.45),
+        rgba(3, 15, 25, 0.75)
+    ),
+    url("images/image_b4461407-2687-4a45-bd49-4937e647d93a.jpg") center/cover no-repeat;
 
-border: none;
-width: 90%;
-height: auto;
-padding: 20px; }
-
-.first-box, .second-box, .third-box {
-    font-size: 22px;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
-}
 
-.first-box h3, .second-box h3, .third-box h3 {
-    font-size: 18px;
-    margin: 5px 0;
-}
-
-.first-box p, .second-box p, .third-box p {
-    font-size: 14px;
-    width: 100%;
-    height: auto;
-    padding: 0;
-    margin: 5px 0;
-    border: none;
-    box-shadow: none;
-    background: none;
-    line-height: 1.4;
-    cursor: pointer;
-
-flex-shrink: 0;}
-.container div:hover  {
-    transform: scale(1.1);
-
-box-shadow: 0 0 25px rgba(0, 150, 255, 0.6);}
-p:hover {
-    background-color: #555555;
-}
-@media (max-width: 600px) {
-h1 {font-size: 32px;}
-p  {font-size: 18px;}
-    .container {
-        flex-direction: column;
-    }
-}
-nav {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-}
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 18px;
-    padding: 10px;
-    transition: 0.3s;}
-nav a:hover {
-    color: var(--main-color);
-    transition: 0.3s;
-    background-color: rgba(255, 255, 255, 0.15);
-    border-radius: 10px;}
-.about-text {
-    color: cyan;
-    font-size: 22px;
     text-align: center;
- 
-max-width: 600px;
-    width: 90%;
-    height: auto;
-    margin: 20px auto;
-    padding: 0;
-    box-shadow: none;
-    background: border: 1px solid cyan;
-   border-radius: 15px;
-background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+/* Hero Content */
+
+.hero-content {
+    max-width: 800px;
     padding: 20px;
 }
-.welcome-text {
-    text-align: center;
-    margin: 20px auto;
-    width: 90%;}
 
-.telegram-link {
-    display: inline-block;
-    color: #0088cc;
+/* Main Heading */
+
+.hero h1 {
+    font-size: 65px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+/* Description */
+
+.hero p {
     font-size: 20px;
-    text-decoration: none;
-    padding: 12px 20px;
-    border: 1px solid #0088cc;
-    border-radius: 12px;
-    background: rgba(0, 136, 204, 0.1);
-    transition: 0.3s;
-}
-.telegram-link:hover {
-    background: #0088cc;
-    color: white;
-    transform: scale(1.1);
-    box-shadow: 0 0 20px #0088cc;
-}
-.telegram-link:active {
-    transform: scale(0.95);
-    background: #006699;
-}
-.contact {
-    text-align: center;
-    margin-top: 40px;
-}
-footer {
-    text-align: center;
-    margin-top: 60px;
-    padding: 20px;
-    color: rgba(255, 255, 255, 0.6);
-
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
-}
-footer p {
-    color: rgba(255, 255, 255, 0.6);
-    font-size: 14px;
-    margin: 0;
-    padding: 10px;
-
-    border: none;
-    box-shadow: none;
-    background: none;
-    cursor: default;
-    transition: 0.3s;
+    color: #c5d4df;
+    margin-bottom: 35px;
 }
 
-footer p:hover {
-    color: cyan;
-}
-.back-to-top {
+/* Hero Button */
+
+.hero-btn {
     display: inline-block;
-    color: cyan;
+
+    padding: 15px 35px;
+
+    background-color: #00e6c3;
+    color: #071421;
+
     text-decoration: none;
     font-size: 16px;
-    padding: 10px 20px;
+    font-weight: bold;
 
-    border: 1px solid cyan;
-    border-radius: 10px;
-    margin-top: 15px;
+    border-radius: 5px;
     transition: 0.3s;
 }
-.back-to-top:hover {
-    background: cyan;
-    color: black;
-    box-shadow: 0 0 20px cyan;
-    transform: scale(1.1);
+
+.hero-btn:hover {
+    background-color: white;
+    transform: translateY(-4px);
 }
+/* Destinations Section */
+.destinations-section {
+    padding: 80px 40px;
+    background-color: #071421;
+    color: white;
+}
+
+.destinations-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.destinations-header h2 {
+    font-size: 36px;
+    color: #00e6c3;
+    margin-bottom: 10px;
+}
+
+.destinations-header p {
+    color: #b8c7d4;
+}
+
+/* Grid Layout */
+.destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.destination-card {
+    background-color: #0d1f30;
+    border: 1px solid #183447;
+    border-radius: 12px;
+    overflow: hidden;
+    min-width: 0;
+}
+/* نرم کردن حرکت کارت */
+.destination-card {
+    background-color: #0d1f30;
+    border: 1px solid #183447;
+    border-radius: 12px;
+    overflow: hidden;
+    min-width: 0;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* افکت هنگام رفتن موس روی کارت */
+.destination-card:hover {
+    transform: translateY(-8px);
+    border-color: #00e6c3;
+    box-shadow: 0 12px 24px rgba(0, 230, 195, 0.15);
+}
+
+
+
+/* Placeholder space while images are not added yet */
+.destination-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    background-color: #183447;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    margin-bottom: 8px;
+    color: #00e6c3;
+}
+
+.card-content p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.6;
+}
+/* Responsive Destinations Grid */
+@media (max-width: 900px) {
+    .destinations-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .destinations-section {
+        padding: 60px 16px;
+    }
+
+    .destinations-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Gallery Section - Masonry Grid */
+.gallery-section {
+    padding: 90px 24px;
+    background: linear-gradient(180deg, rgba(8, 20, 34, 0.92), rgba(5, 13, 24, 0.98));
+    color: #e6f7ff;
+}
+
+.gallery-header {
+    max-width: 720px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.gallery-header h2 {
+    margin: 0 0 10px;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    color: #ffffff;
+}
+
+.gallery-header p {
+    margin: 0;
+    color: #9ec5d6;
+    font-size: 1rem;
+}
+
+.gallery-masonry {
+    max-width: 1200px;
+    margin: 0 auto;
+    column-count: 3;
+    column-gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    margin: 0 0 20px;
+    break-inside: avoid;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #0d2236;
+    border: 1px solid rgba(56, 224, 242, 0.18);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease, filter 0.4s ease;
+}
+
+/* اندازه‌های متفاوت برای ایجاد ریتم Masonry */
+.gallery-item.tall img {
+    aspect-ratio: 3 / 4;
+}
+
+.gallery-item.wide img {
+    aspect-ratio: 16 / 10;
+}
+
+.gallery-item.square img {
+    aspect-ratio: 1 / 1;
+}
+
+.gallery-caption {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 18px 20px;
+    background: linear-gradient(to top, rgba(4, 14, 26, 0.9), rgba(4, 14, 26, 0));
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.gallery-caption span {
+    display: block;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #38e0f2;
+}
+
+.gallery-caption strong {
+    display: block;
+    font-size: 1.05rem;
+    color: #ffffff;
+}
+
+.gallery-item:hover {
+    transform: translateY(-6px);
+    border-color: rgba(56, 224, 242, 0.75);
+    box-shadow: 0 18px 36px rgba(0, 195, 220, 0.22);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+    filter: brightness(0.82);
+}
+
+.gallery-item:hover .gallery-caption {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive Gallery */
+@media (max-width: 960px) {
+    .gallery-masonry {
+        column-count: 2;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-section {
+        padding: 64px 16px;
+    }
+
+    .gallery-masonry {
+        column-count: 1;
+    }
+}
+
+
     </style>
+
 </head>
 
 <body>
-<nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>   <a href="#projects">Projects</a> <a href="#contact">Contact</a>  
-</nav>
-<div class="hero">
-    <h1 id="home">Hello, I'm Aydin Tadayon</h1>
-    <p class="hero-text">I'm learning to build things with code.</p>
-    <button onclick="location.href='#projects'">Explore My Projects</button>
-</div>
-<section id="about">
-    <h2>About Me</h2>
-  <p class="about-text">
-    Hello, I'm Aydin Tadayon. I'm an aspiring developer passionate about technology and software development. I'm currently learning programming and building projects to turn my ideas into reality.
-    <br><br>
-    My goal is to grow as a developer, explore new technologies, and create useful digital products.
-</p>      </section>
-<section id="projects"><h2>My Projects</h2>
-<div class="container">
-    <div class="first-box" onclick="alert('This is my first website!')">
-<h3>My First Website</h3>
-<p>A simple website built with HTML and CSS.</p>
-</div>    <div class="second-box" onclick="alert('This is my learning journey!')">
-    <h3>My Learning Journey</h3>
-    <p>Learning HTML, CSS and JavaScript.</p>
-</div>
-    <div class="third-box" onclick="alert('These are my future goals!')"><h3>My Future Goals</h3><p>Building websites and learning programming.</p></div>
-</div></section>
-<button onclick="alert('Welcome to my website!')">Click Me!</button>
-<section id="contact">
-    <div class="contact">
-        <h2>Contact Me</h2>
- 
-       <a class="telegram-link" href="https://t.me/aydintedy" target="_blank">
-            ✈️ Telegram: @aydintedy
-        </a>
-    </div>
-</section>
-<a href="#home" class="back-to-top">⬆ Back to Top</a>
-<footer>
-    <p>© 2026 Aydin. All rights reserved.</p>
-</footer>
+
+<!--Navigation Bar-->
+<nav class="navbar">
+    <div class="logo"> Beyond The Map </div>
+    <ul class="nav-links">
+    <li> <a href="#home">Home</a></li>
+    <li> <a href="#destinations">Destinations</a></li>
+    <li> <a href="#gallery">Gallery</a></li>
+    </ul>
+    </nav>
+       <!-- Hero Section -->
+       <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Beyond The Map</h1>
+            <p>discover the World Beyond Your Imagination</p>
+            <a href="#destinations" class="hero-btn">Explore Destinations</a>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations-section">
+        <div class="destinations-header">
+            <h2>Popular destinations</h2>
+            <p>Carefully selected places around the world.</p>
+        </div>
+
+        <div class="destinations-grid">
+            <!-- Card 1 -->
+            <article class="destination-card">
+                <img src="images/swiss-alps.jpg.jpg" alt="Swiss Alps">
+                <div class="card-content">
+                    <h3>Swiss Alps</h3>
+                    <p>Snowy peaks, alpine trains, and fresh mountain air.</p>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="destination-card">
+                <img src="images/santorini-.jpg.jpg" alt="santorini">
+                <div class="card-content">
+                    <h3>santorini</h3>
+                    <p>Whitewashed cliffs, blue domes, and Aegean sunsets.</p>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="destination-card">
+                <img src="images/iceland.jpg.jpg" alt="Iceland">
+                <div class="card-content">
+                    <h3>Iceland</h3>
+                    <p>Waterfalls, volcanic Landscapes, and northern Lights.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="gallery-header">
+            <h2>Gallery</h2>
+            <p>Moments and landscapes captured across different corners of the world.</p>
+        </div>
+
+        <div class="gallery-masonry">
+            <figure class="gallery-item tall">
+                <img src="images/gallery-kyoto.jpg.jpg" alt="Kyoto, Japan">
+                <figcaption class="gallery-caption">
+                    <span>Japan</span>
+                    <strong>Kyoto Lantern Streets</strong>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item wide">
+                <img src="images/gallery-dolomites.jpg.jpg" alt="Dolomites, Italy">
+                <figcaption class="gallery-caption">
+                    <span>Italy</span>
+                    <strong>Dolomites Sunrise</strong>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item square">
+                <img src="images/gallery-patagonia.jpg.jpg" alt="Patagonia, Chile">
+                <figcaption class="gallery-caption">
+                    <span>Chile</span>
+                    <strong>Patagonia Peaks</strong>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item tall">
+                <img src="images/gallery-lofoten.jpg.jpg" alt="Lofoten, Norway">
+                <figcaption class="gallery-caption">
+                    <span>Norway</span>
+                    <strong>Lofoten Fjords</strong>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item wide">
+                <img src="images/gallery-petra.jpg.jpg" alt="Petra, Jordan">
+                <figcaption class="gallery-caption">
+                    <span>Jordan</span>
+                    <strong>Petra Canyon</strong>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item square">
+                <img src="images/gallery-banff.jpg.jpg" alt="Banff, Canada">
+                <figcaption class="gallery-caption">
+                    <span>Canada</span>
+                    <strong>Banff Turquoise Lake</strong>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+                                        
+
 </body>
+
 </html>
+
+
+
